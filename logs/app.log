@@ -1,0 +1,172 @@
+2025-11-16 16:13:58.841 [main] INFO  org.example.Main - Starting Social Media Application User Module.
+2025-11-16 16:13:59.083 [main] INFO  org.example.config.MongoDBConfig - MongoDB connected successfully to database: social_media_app
+2025-11-16 16:13:59.091 [main] INFO  o.example.controller.UserController - UserController started.
+2025-11-16 16:14:16.869 [main] DEBUG org.example.config.DBPool - Database Config -> URL: jdbc:mysql://localhost:3306/social_media_app?useSSL=false&serverTimezone=UTC, User: root
+2025-11-16 16:14:16.888 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-16 16:14:17.093 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1477089c
+2025-11-16 16:14:17.096 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-16 16:14:17.096 [main] INFO  org.example.config.DBPool - HikariCP Connection Pool initialized successfully.
+2025-11-16 16:14:17.422 [main] INFO  org.example.service.UserService - Login successful for user: ajit07
+2025-11-16 16:14:17.423 [main] INFO  o.example.controller.UserController - User logged in successfully: ajit07
+2025-11-16 16:14:17.423 [main] INFO  o.example.controller.UserController - Entered dashboard for user: ajit07
+2025-11-16 16:15:10.055 [main] INFO  org.example.dao.NotificationDao - Notification created from user 6 to user 1
+2025-11-16 16:15:10.055 [main] INFO  o.e.service.NotificationService - Follow request notification created from user 6 to user 1
+2025-11-16 16:15:10.056 [main] INFO  o.example.controller.UserController - User ajit07 sent follow request to suhas_mali_
+2025-11-16 16:15:44.528 [main] INFO  o.example.controller.UserController - User logged out: ajit07
+2025-11-16 16:15:56.610 [main] INFO  org.example.service.UserService - Login successful for user: suhas_mali_
+2025-11-16 16:15:56.610 [main] INFO  o.example.controller.UserController - User logged in successfully: suhas_mali_
+2025-11-16 16:15:56.610 [main] INFO  o.example.controller.UserController - Entered dashboard for user: Suhas_Mali_
+2025-11-16 16:16:20.674 [main] INFO  org.example.dao.FollowerDao - User 6 followed user 1
+2025-11-16 16:16:20.681 [main] INFO  org.example.dao.NotificationDao - Notification 5 status updated to ACCEPTED
+2025-11-16 16:16:20.682 [main] INFO  o.e.service.NotificationService - Follow request accepted, notification id 5
+2025-11-16 16:17:37.332 [main] ERROR org.example.Main - Unexpected error occurred in main application.
+java.lang.IllegalArgumentException: state should be: hexString has 24 characters
+	at org.bson.assertions.Assertions.isTrueArgument(Assertions.java:64)
+	at org.bson.types.ObjectId.parseHexString(ObjectId.java:419)
+	at org.bson.types.ObjectId.<init>(ObjectId.java:205)
+	at org.example.controller.PostController.createPost(PostController.java:59)
+	at org.example.controller.PostController.start(PostController.java:40)
+	at org.example.controller.UserController.userDashboard(UserController.java:182)
+	at org.example.controller.UserController.loginUser(UserController.java:149)
+	at org.example.controller.UserController.start(UserController.java:48)
+	at org.example.Main.main(Main.java:15)
+2025-11-16 16:17:37.375 [main] INFO  org.example.Main - Social Media Application terminated.
+2025-11-16 16:50:20.596 [main] WARN  o.e.service.NotificationService - Notification id 1 not found for accept
+2025-11-16 16:50:20.671 [main] INFO  o.e.service.NotificationService - Follow request denied, notification id 1
+2025-11-16 16:50:20.697 [main] WARN  o.e.service.NotificationService - Notification id 1 not pending follow request
+2025-11-16 16:50:20.730 [main] INFO  o.e.service.NotificationService - Follow request accepted, notification id 1
+2025-11-16 16:50:20.743 [main] INFO  o.e.service.NotificationService - Follow request notification created from user 1 to user 2
+2025-11-16 16:50:20.751 [main] WARN  o.e.service.NotificationService - User 1 cannot follow themselves
+2025-11-16 16:50:20.758 [main] WARN  o.e.service.NotificationService - Failed to create follower entry for notification 1
+2025-11-16 16:50:20.770 [main] WARN  o.e.service.NotificationService - Notification id 1 not found for deny
+2025-11-16 16:50:20.779 [main] WARN  o.e.service.NotificationService - Notification id 1 not pending follow request
+2025-11-16 16:50:20.789 [main] WARN  o.e.service.NotificationService - Follow request already pending from user 1 to user 2
+2025-11-16 16:50:20.872 [main] INFO  o.e.service.ResetPasswordService - OTP verification for email test@example.com result: true
+2025-11-16 16:50:20.883 [main] WARN  o.e.service.ResetPasswordService - OTP expired for email test@example.com
+2025-11-16 16:50:20.975 [main] INFO  o.e.service.ResetPasswordService - OTP verification for email test@example.com result: true
+2025-11-16 16:50:20.978 [main] INFO  o.e.service.ResetPasswordService - Password reset successful for email test@example.com
+2025-11-16 16:50:21.201 [main] INFO  o.e.service.ResetPasswordService - OTP email sent to test@example.com
+2025-11-16 16:50:22.008 [main] WARN  org.example.service.UserService - Login failed: invalid password for suhas
+2025-11-16 16:50:22.385 [main] INFO  org.example.service.UserService - User registered successfully: suhas
+2025-11-16 16:50:23.097 [main] INFO  org.example.service.UserService - Login successful for user: suhas
+2025-11-16 16:50:23.101 [main] WARN  org.example.service.UserService - Login failed: no user found for username/email unknown
+2025-11-16 16:50:23.105 [main] WARN  org.example.service.UserService - Registration attempt failed: Username exists - suhas2025-11-17 19:45:37.361 [main] INFO  com.example.Main - Starting Social Media Application User Module.
+2025-11-17 19:45:37.736 [main] INFO  com.example.config.MongoDBConfig - MongoDB connected successfully to database: social_media_app02
+2025-11-17 19:45:37.752 [main] INFO  c.example.controller.UserController - UserController started.
+2025-11-17 19:46:28.402 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-17 19:46:28.722 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@32193bea
+2025-11-17 19:46:28.725 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-17 19:46:28.725 [main] INFO  com.example.config.DBConnection - HikariCP Connection Pool initialized successfully.
+2025-11-17 19:46:29.226 [main] INFO  com.example.dao.UserDao - User created successfully: harsha123
+2025-11-17 19:46:29.228 [main] INFO  com.example.service.UserService - User registered successfully: harsha123
+2025-11-17 19:46:29.228 [main] INFO  c.example.controller.UserController - User registered successfully: harsha123
+2025-11-17 19:46:29.228 [main] INFO  c.example.controller.UserController - Entered dashboard for user: harsha123
+2025-11-17 19:47:04.430 [main] INFO  c.example.controller.UserController - User logged out: harsha123
+2025-11-17 19:47:46.447 [main] INFO  com.example.dao.UserDao - User created successfully: trivikram123
+2025-11-17 19:47:46.448 [main] INFO  com.example.service.UserService - User registered successfully: trivikram123
+2025-11-17 19:47:46.448 [main] INFO  c.example.controller.UserController - User registered successfully: trivikram123
+2025-11-17 19:47:46.448 [main] INFO  c.example.controller.UserController - Entered dashboard for user: trivikram123
+2025-11-17 19:47:52.893 [main] INFO  c.example.controller.UserController - User logged out: trivikram123
+2025-11-17 19:48:36.367 [main] INFO  com.example.dao.UserDao - User created successfully: anu123
+2025-11-17 19:48:36.368 [main] INFO  com.example.service.UserService - User registered successfully: anu123
+2025-11-17 19:48:36.368 [main] INFO  c.example.controller.UserController - User registered successfully: anu123
+2025-11-17 19:48:36.368 [main] INFO  c.example.controller.UserController - Entered dashboard for user: anu123
+2025-11-17 19:49:23.195 [main] INFO  c.example.controller.UserController - User logged out: anu123
+2025-11-17 19:49:51.991 [main] INFO  com.example.dao.UserDao - User created successfully: varsha123
+2025-11-17 19:49:51.993 [main] INFO  com.example.service.UserService - User registered successfully: varsha123
+2025-11-17 19:49:51.994 [main] INFO  c.example.controller.UserController - User registered successfully: varsha123
+2025-11-17 19:49:51.994 [main] INFO  c.example.controller.UserController - Entered dashboard for user: varsha123
+2025-11-17 19:50:20.657 [main] ERROR com.example.dao.NotificationDao - Error checking pending follow request from 0 to 4: Unknown column 'from_user_id' in 'where clause'
+java.sql.SQLSyntaxErrorException: Unknown column 'from_user_id' in 'where clause'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:1056)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeQuery(ProxyPreparedStatement.java:52)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeQuery(HikariProxyPreparedStatement.java)
+	at com.example.dao.NotificationDao.existsPendingFollowRequest(NotificationDao.java:101)
+	at com.example.service.NotificationService.createFollowRequest(NotificationService.java:39)
+	at com.example.controller.UserController.followUser(UserController.java:207)
+	at com.example.controller.UserController.userDashboard(UserController.java:177)
+	at com.example.controller.UserController.registerUser(UserController.java:129)
+	at com.example.controller.UserController.start(UserController.java:47)
+	at com.example.Main.main(Main.java:15)
+2025-11-17 19:50:20.694 [main] ERROR com.example.dao.NotificationDao - Error creating notification: Unknown column 'from_user_id' in 'field list'
+java.sql.SQLSyntaxErrorException: Unknown column 'from_user_id' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at com.example.dao.NotificationDao.createNotification(NotificationDao.java:30)
+	at com.example.service.NotificationService.createFollowRequest(NotificationService.java:51)
+	at com.example.controller.UserController.followUser(UserController.java:207)
+	at com.example.controller.UserController.userDashboard(UserController.java:177)
+	at com.example.controller.UserController.registerUser(UserController.java:129)
+	at com.example.controller.UserController.start(UserController.java:47)
+	at com.example.Main.main(Main.java:15)
+2025-11-17 19:50:20.695 [main] WARN  c.e.service.NotificationService - Failed to create follow request notification from user 0 to user 4
+2025-11-17 19:50:20.695 [main] WARN  c.example.controller.UserController - User varsha123 failed to send follow request to varsha123
+2025-11-17 20:03:54.958 [main] INFO  com.example.Main - Starting Social Media Application User Module.
+2025-11-17 20:03:55.337 [main] INFO  com.example.config.MongoDBConfig - MongoDB connected successfully to database: social_media_app02
+2025-11-17 20:03:55.353 [main] INFO  c.example.controller.UserController - UserController started.
+2025-11-17 20:04:11.040 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-17 20:04:11.275 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7d64e326
+2025-11-17 20:04:11.280 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-17 20:04:11.280 [main] INFO  com.example.config.DBConnection - HikariCP Connection Pool initialized successfully.
+2025-11-17 20:04:11.755 [main] INFO  com.example.service.UserService - Login successful for user: varsha123
+2025-11-17 20:04:11.757 [main] INFO  c.example.controller.UserController - User logged in successfully: varsha123
+2025-11-17 20:04:11.757 [main] INFO  c.example.controller.UserController - Entered dashboard for user: varsha123
+2025-11-17 20:04:22.904 [main] WARN  c.e.service.NotificationService - User 4 cannot follow themselves
+2025-11-17 20:04:22.904 [main] WARN  c.example.controller.UserController - User varsha123 failed to send follow request to varsha123
+2025-11-17 20:04:56.609 [main] INFO  com.example.dao.NotificationDao - Notification created from user 4 to user 2
+2025-11-17 20:04:56.610 [main] INFO  c.e.service.NotificationService - Follow request notification created from user 4 to user 2
+2025-11-17 20:04:56.610 [main] INFO  c.example.controller.UserController - User varsha123 sent follow request to trivikram123
+2025-11-17 20:59:24.947 [main] INFO  com.example.Main - Starting Social Media Application User Module.
+2025-11-17 20:59:25.297 [main] INFO  com.example.config.MongoDBConfig - MongoDB connected successfully to database: social_media_app02
+2025-11-17 20:59:25.310 [main] INFO  c.example.controller.UserController - UserController started.
+2025-11-17 20:59:43.977 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-11-17 20:59:44.221 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7d64e326
+2025-11-17 20:59:44.224 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-11-17 20:59:44.224 [main] INFO  com.example.config.DBConnection - HikariCP Connection Pool initialized successfully.
+2025-11-17 20:59:44.721 [main] INFO  com.example.service.UserService - Login successful for user: trivikram123
+2025-11-17 20:59:44.723 [main] INFO  c.example.controller.UserController - User logged in successfully: trivikram123
+2025-11-17 20:59:44.723 [main] INFO  c.example.controller.UserController - Entered dashboard for user: trivikram123
+2025-11-17 21:00:15.348 [main] INFO  com.example.dao.NotificationDao - Notification created from user 2 to user 3
+2025-11-17 21:00:15.348 [main] INFO  c.e.service.NotificationService - Follow request notification created from user 2 to user 3
+2025-11-17 21:00:15.349 [main] INFO  c.example.controller.UserController - User trivikram123 sent follow request to anu123
+2025-11-17 21:01:19.556 [main] WARN  c.e.service.NotificationService - Notification id 8 not found for accept
+2025-11-17 21:02:05.636 [main] INFO  com.example.dao.FollowerDao - User 4 followed user 2
+2025-11-17 21:02:05.645 [main] INFO  com.example.dao.NotificationDao - Notification 1 status updated to ACCEPTED
+2025-11-17 21:02:05.645 [main] INFO  c.e.service.NotificationService - Follow request accepted, notification id 1
+2025-11-17 21:03:28.075 [main] WARN  c.example.controller.UserController - Invalid dashboard menu input.
+java.lang.NumberFormatException: For input string: "First Comment"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.example.controller.PostController.commentPost(PostController.java:87)
+	at com.example.controller.PostController.start(PostController.java:43)
+	at com.example.controller.UserController.userDashboard(UserController.java:182)
+	at com.example.controller.UserController.loginUser(UserController.java:149)
+	at com.example.controller.UserController.start(UserController.java:48)
+	at com.example.Main.main(Main.java:15)
+2025-11-17 21:06:07.131 [main] WARN  c.e.service.NotificationService - Follow request already pending from user 2 to user 3
+2025-11-17 21:06:07.132 [main] WARN  c.example.controller.UserController - User trivikram123 failed to send follow request to anu123
+2025-11-17 21:06:18.830 [main] INFO  c.example.controller.UserController - User logged out: trivikram123
+2025-11-17 21:06:29.430 [main] INFO  com.example.service.UserService - Login successful for user: anu123
+2025-11-17 21:06:29.431 [main] INFO  c.example.controller.UserController - User logged in successfully: anu123
+2025-11-17 21:06:29.436 [main] INFO  c.example.controller.UserController - Entered dashboard for user: anu123
+2025-11-17 21:06:45.509 [main] INFO  com.example.dao.FollowerDao - User 2 followed user 3
+2025-11-17 21:06:45.517 [main] INFO  com.example.dao.NotificationDao - Notification 2 status updated to ACCEPTED
+2025-11-17 21:06:45.518 [main] INFO  c.e.service.NotificationService - Follow request accepted, notification id 2
+2025-11-17 21:07:06.348 [main] INFO  c.example.controller.UserController - User logged out: anu123
+2025-11-17 21:07:22.182 [main] INFO  com.example.service.UserService - Login successful for user: trivikram123
+2025-11-17 21:07:22.183 [main] INFO  c.example.controller.UserController - User logged in successfully: trivikram123
+2025-11-17 21:07:22.183 [main] INFO  c.example.controller.UserController - Entered dashboard for user: trivikram123
+2025-11-17 21:13:46.575 [main] INFO  c.example.controller.UserController - User logged out: trivikram123
+2025-11-17 21:13:52.799 [main] INFO  c.example.controller.UserController - Exiting UserController.
+2025-11-17 21:13:52.799 [main] INFO  com.example.Main - Social Media Application terminated.
